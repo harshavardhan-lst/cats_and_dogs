@@ -1,0 +1,5 @@
+# Notebook dependencies; original environment versions were not recorded.
+jupyterlab
+tensorflow
+numpy
+pillow
